@@ -1,0 +1,25 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+}
+
+img {
+  width: 150px;
+  border-radius: 10px;
+}
+
+
+button {
+  padding: 15px ;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(255, 127, 80, 0.445);
+  color: #fff;
+  transition: ease-in .3s all;
+
+}
+
+button:hover{
+  background-color: rgba(255, 127, 80, 0.822);
+}
